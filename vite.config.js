@@ -16,10 +16,5 @@ export default defineConfig({
         assetFileNames: 'assets/[ext]/[name]-[hash].[ext]'
       }
     }
-  },
-  server: {
-    headers: {
-      'Content-Type': 'application/javascript'
-    }
   }
 })
