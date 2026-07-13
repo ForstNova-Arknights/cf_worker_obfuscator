@@ -5,6 +5,9 @@ on:
     branches:
       - master # 或者 master，取决于你的默认分支名
 
+permissions:
+  contents: write
+
 jobs:
   deploy:
     runs-on: ubuntu-latest
